@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.nav-bar {
+  background-color: #333;
+  padding: 1em;
+}
+.nav-bar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 30px;
+}
+.nav-bar li {
+  display: inline-block;
+  margin: right 20px;
+  text-align: center;
+}
+
+.nav-bar a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.nav-bar a :hover {
+  color: #ccc;
+}
+.nav-bar a.active {
+  color: #4caf50;
+}
+.header {
+  background-color: bisque;
+  height: 800px;
+}
+/***box*****/
+.box1 img {
+  margin-left: 250px;
+  margin-top: 60px;
+}
+.box2 {
+  margin: auto;
+  position: relative;
+  top: -70px;
+}
+/*******text******/
+.text {
+  background-color: rgb(16, 16, 11);
+  padding: 30px;
+  max-width: 350px;
+  color: white;
+  border-radius: 8px;
+  margin: auto;
+}
+.text h1 {
+  font-size: 23px;
+  margin-bottom: 20px;
+}
+.text p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/***button***/
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: white;
+  color: tan;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+.btn :hover {
+  background-color: #ddd;
+}
+
+/***logo***/
+.logo {
+  position: fixed;
+  top: 200px;
+  left: 75%;
+}
+.logo2 img {
+  height: 80px;
+  width: auto;
+}
+
+.logo2 {
+  margin-left: auto;
+}
+.input1 {
+  background-color: #92a392;
+  height: 800px;
+}
+.input2 {
+  background-color: #c9ae9a;
+}
+.input3 {
+  background-color: #fdb37b;
+}
+.input4 {
+  background-color: #7c583c;
+}
+.input5 {
+  background-color: #0d1c0f;
+}
+.input6 {
+  background-color: #c9ae9a;
+}
+
+.footer {
+  background-color: #333;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+.footer-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.footer-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.footer-links a {
+  color: #fff;
+  text-decoration: none;
+}
+.social-media {
+  margin-top: 10px;
+}
+.social-media a {
+  color: #fff;
+  margin: 0 10px;
+  font-size: 18px;
+}
